@@ -1477,6 +1477,13 @@
       "when": 1794155404063,
       "tag": "0210_add_documents_created_by_agent_id",
       "breakpoints": true
+    },
+    {
+      "idx": 211,
+      "version": "7",
+      "when": 1794155452896,
+      "tag": "0211_add_documents_created_by_agent_id_fk",
+      "breakpoints": true
     }
   ],
   "version": "6"
