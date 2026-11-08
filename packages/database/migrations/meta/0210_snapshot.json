@@ -6,7 +6,7 @@
   },
   "dialect": "postgresql",
   "enums": {},
-  "id": "fad6642c-421d-46b8-ae16-f76f42adf354",
+  "id": "3509e944-0083-4034-9cc0-eeb852dd14da",
   "policies": {},
   "prevId": "c1058806-e910-4f65-99ad-9f434bc92441",
   "roles": {},
@@ -18594,22 +18594,6 @@
             }
           ],
           "isUnique": false,
-          "concurrently": false,
-          "method": "btree",
-          "with": {}
-        },
-        "documents_created_by_agent_id_idx": {
-          "name": "documents_created_by_agent_id_idx",
-          "columns": [
-            {
-              "expression": "created_by_agent_id",
-              "isExpression": false,
-              "asc": true,
-              "nulls": "last"
-            }
-          ],
-          "isUnique": false,
-          "where": "\"documents\".\"created_by_agent_id\" is not null",
           "concurrently": false,
           "method": "btree",
           "with": {}
