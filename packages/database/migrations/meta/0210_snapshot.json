@@ -6,7 +6,7 @@
   },
   "dialect": "postgresql",
   "enums": {},
-  "id": "3509e944-0083-4034-9cc0-eeb852dd14da",
+  "id": "84df693b-954d-4d02-ba41-e9abce541a95",
   "policies": {},
   "prevId": "c1058806-e910-4f65-99ad-9f434bc92441",
   "roles": {},
@@ -18750,15 +18750,6 @@
           "columnsFrom": ["workspace_id"],
           "columnsTo": ["id"],
           "onDelete": "cascade",
-          "onUpdate": "no action"
-        },
-        "documents_created_by_agent_id_agents_id_fk": {
-          "name": "documents_created_by_agent_id_agents_id_fk",
-          "tableFrom": "documents",
-          "tableTo": "agents",
-          "columnsFrom": ["created_by_agent_id"],
-          "columnsTo": ["id"],
-          "onDelete": "set null",
           "onUpdate": "no action"
         }
       },
