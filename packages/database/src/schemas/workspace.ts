@@ -69,6 +69,9 @@ export const workspaceMembers = pgTable(
     // duties in each workspace. Lengths are enforced by the API, not the column.
     title: text('title'),
     responsibilities: text('responsibilities'),
+    // The member's own pick for their profile color (`#rrggbb`); null follows
+    // their avatar.
+    badgeColor: text('badge_color'),
     joinedAt: timestamptz('joined_at').notNull().defaultNow(),
     updatedAt: updatedAt(),
     deletedAt: timestamptz('deleted_at'),
